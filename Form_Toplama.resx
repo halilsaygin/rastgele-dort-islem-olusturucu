@@ -120,12 +120,11 @@
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="lbl_cizgi.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAAPwAAAARCAYAAAD5ccE7AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wQAADsEBuJFr7QAAAPhJREFUeF7t0zFqg3AAhXFB8C4ex0skOHgFTxDETE6C4uDu3kwewTmTYEMmBUd9
-        IUXqYpdCU8z/+8G3vfVZ+vzQq7RtqyzLdDqdviuKQl3XLQsAf+mlhwfwvzg8YBAODxiEwwMG2Tz8OI5q
-        mkZVVel8PiuKIiLaQXEcK89zXS4X9X2/PHq1efjb7aY0TeV5nhzHkWVZRLSDbNuW67oKgkDX63V59IrD
-        E71RHJ7IoDg8kUH96vDDMKiuayVJIt/3dTgciGgHHY9HhWGosix1v9+XR682D/80z/NX0zQR0c56fnfL
-        j4cH8H44PGAQDg8YhMMDBuHwgDGkB2Eiggej2FOrAAAAAElFTkSuQmCC
+        iVBORw0KGgoAAAANSUhEUgAAAPwAAAAGCAYAAADnovMYAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        wQAADsEBuJFr7QAAALFJREFUWEft0yEOgzAUBuCXIDhG8ZCQcIFO4KaKbVJVg9sRVnAoMDMzu8I4QRHI
+        Tc5NLDNLOMPyFszULrDmF98RPhqG4WSMeRRFsWRZBgAByvN8KcvySU3TXKSU7ziOmYgAIEBRFHGSJExt
+        294QHiBsa3ghBJNz7orwAGH7hu/7/qi1vqdp+lLbDSulACAwVVWxMYZpHEfZdd2uruu9Px/Ye/+TtdYB
+        wP9Z/07TxPM88wcNcgVGrbXaBwAAAABJRU5ErkJggg==
 </value>
   </data>
 </root>

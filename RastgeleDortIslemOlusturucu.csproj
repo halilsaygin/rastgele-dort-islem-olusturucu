@@ -46,6 +46,24 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Form_Bolme.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Bolme.Designer.cs">
+      <DependentUpon>Form_Bolme.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Carpma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Carpma.Designer.cs">
+      <DependentUpon>Form_Carpma.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Cikarma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Cikarma.Designer.cs">
+      <DependentUpon>Form_Cikarma.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form_Main.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -60,6 +78,15 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form_Bolme.resx">
+      <DependentUpon>Form_Bolme.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Carpma.resx">
+      <DependentUpon>Form_Carpma.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Cikarma.resx">
+      <DependentUpon>Form_Cikarma.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Form_Main.resx">
       <DependentUpon>Form_Main.cs</DependentUpon>
     </EmbeddedResource>
