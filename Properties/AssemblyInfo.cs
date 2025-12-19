@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // Bir bütünleştirilmiş koda ilişkin Genel Bilgiler aşağıdaki öznitelikler kümesiyle
 // denetlenir. Bütünleştirilmiş kod ile ilişkili bilgileri değiştirmek için
 // bu öznitelik değerlerini değiştirin.
-[assembly: AssemblyTitle("RastgeleDortIslemOlusturucu")]
-[assembly: AssemblyDescription("")]
+[assembly: AssemblyTitle("Dört İşlem Oluşturucu")]
+[assembly: AssemblyDescription("Matematik öğretmenleri ve öğrenciler için dört işlem soruları oluşturan uygulama")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("RastgeleDortIslemOlusturucu")]
+[assembly: AssemblyCompany("Eğitim Yazılımları")]
+[assembly: AssemblyProduct("Dört İşlem Oluşturucu")]
 [assembly: AssemblyCopyright("Copyright ©  2024")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
