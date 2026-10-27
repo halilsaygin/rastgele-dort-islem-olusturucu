@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Dört İşlem Oluşturucu
+Comment=Pardus ETAP Rastgele Dört İşlem Oluşturucu Eğitim Uygulaması
+Exec=rastgele-dort-islem-olusturucu
+Icon=rastgele-dort-islem-olusturucu
+Terminal=false
+Categories=Education;Math;
+Keywords=toplama;çıkarma;çarpma;bölme;dört işlem;matematik;eğitim;etap;pardus;
+StartupNotify=true
+StartupWMClass=rastgele-dort-islem-olusturucu

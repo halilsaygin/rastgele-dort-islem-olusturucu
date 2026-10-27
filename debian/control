@@ -1,0 +1,21 @@
+Source: rastgele-dort-islem-olusturucu
+Section: education
+Priority: optional
+Maintainer: halilsaygin <hllsygn357@hotmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/halilsaygin/rastgele-dort-islem-olusturucu
+Rules-Requires-Root: no
+
+Package: rastgele-dort-islem-olusturucu
+Architecture: all
+Section: education
+Depends: ${misc:Depends},
+         python3,
+         python3-gi,
+         python3-gi-cairo,
+         gir1.2-gtk-4.0
+Description: Pardus ETAP icin rastgele dort islem olusturucu egitim uygulamasi
+ Matematik ogretmenleri ve ogrenciler icin tasarlanmis, toplama, cikarma,
+ carpma ve bolme islemlerini manuel basamak secimiyle veya rastgele modda
+ olusturan PyGTK4 (GTK4) tabanli Pardus ETAP egitim uygulamasi.

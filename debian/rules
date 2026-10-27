@@ -1,0 +1,17 @@
+#!/usr/bin/make -f
+# ============================================================================
+# Debian paket yapılandırması
+# ============================================================================
+
+# DrvFs/Windows dosya sistemlerinde (WSL üzerinden çalışırken) veri config
+# dosyaları yanlışlıkla "çalıştırılabilir" görünebilir. debhelper bu durumda
+# dosyayı "executable config" sanıp betik olarak çalıştırmaya çalışır ve
+# hata verir. İzinleri normalleştirerek her iki ortamda da tutarlı davranış
+# sağlanır (Linux tarafında zaten 644 olmalıdır).
+NORMALIZE_CONFIG_PERMS = chmod -x debian/install debian/dirs debian/docs \
+	debian/examples debian/links debian/*.install debian/*.dirs \
+	debian/*.docs debian/*.examples debian/*.links 2>/dev/null || true
+
+%:
+	$(NORMALIZE_CONFIG_PERMS)
+	dh $@

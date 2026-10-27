@@ -1,0 +1,14 @@
+rastgele-dort-islem-olusturucu (1.0.0) unstable; urgency=medium
+
+  * Pardus ETAP Linux için PyGTK4 (GTK4) ile yeniden tasarlandı.
+  * Pencere basliklari tek yerde gosterilecek sekilde duzenlendi.
+  * Debian paket yapılandırması eklendi (Section: education).
+  * Bakım (maintainer) betikleri eklendi: postinst (baytkod derleme, masaüstü
+    veritabanı ve hicolor simge önbelleği güncellemesi), prerm (__pycache__
+    temizliği), postrm (veritabanı temizliği).
+  * Simgeler standart hicolor hiyerarşisine taşındı (48x48, 64x64, 128x128,
+    256x256); /usr/share/pixmaps geriye dönük uyumluluk için korundu.
+  * Kullanılmayan görsel kalıntıları temizlendi (alt_cizgi.png,
+    bolme_cizgiler.png) - bölme çizgileri artık GTK CSS border ile çiziliyor.
+
+ -- halilsaygin <hllsygn357@hotmail.com>  Sat, 17 Oct 2026 12:00:00 +0300

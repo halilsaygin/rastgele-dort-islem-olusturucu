@@ -1,0 +1,25 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+    configure)
+        # Python baytkodlarını hedef sistemde derle
+        if command -v python3 >/dev/null 2>&1; then
+            python3 -m compileall -q /usr/share/rastgele-dort-islem-olusturucu >/dev/null 2>&1 || true
+        fi
+
+        # Masaüstü başlatıcı veritabanını güncelle
+        if command -v update-desktop-database >/dev/null 2>&1; then
+            update-desktop-database -q /usr/share/applications || true
+        fi
+
+        # Hicolor simge önbelleğini yenile
+        if command -v gtk-update-icon-cache >/dev/null 2>&1; then
+            gtk-update-icon-cache -q -t -f /usr/share/icons/hicolor || true
+        fi
+        ;;
+esac
+
+#DEBHELPER#
+
+exit 0
