@@ -3,7 +3,6 @@ src usr/share/rastgele-dort-islem-olusturucu/
 resources usr/share/rastgele-dort-islem-olusturucu/
 debian/bin/rastgele-dort-islem-olusturucu usr/bin/
 rastgele-dort-islem-olusturucu.desktop usr/share/applications/
-resources/icons/app_icon.png usr/share/pixmaps/
 resources/icons/rastgele-dort-islem-olusturucu.png usr/share/pixmaps/
 icons/hicolor/48x48/apps/rastgele-dort-islem-olusturucu.png usr/share/icons/hicolor/48x48/apps/
 icons/hicolor/64x64/apps/rastgele-dort-islem-olusturucu.png usr/share/icons/hicolor/64x64/apps/

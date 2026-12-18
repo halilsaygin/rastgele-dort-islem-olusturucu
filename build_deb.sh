@@ -74,9 +74,7 @@ install -m 0755 "${SRC_DIR}/debian/bin/rastgele-dort-islem-olusturucu" \
 install -m 0644 "${SRC_DIR}/rastgele-dort-islem-olusturucu.desktop" \
     "${STAGE}/usr/share/applications/rastgele-dort-islem-olusturucu.desktop"
 
-# İkonlar (pixmaps - geriye dönük uyumluluk)
-install -m 0644 "${SRC_DIR}/resources/icons/app_icon.png" \
-    "${STAGE}/usr/share/pixmaps/app_icon.png"
+# İkonlar (pixmaps - geriye dönük uyumluluk; dosya adı paket adıyla aynı olmalı)
 install -m 0644 "${SRC_DIR}/resources/icons/rastgele-dort-islem-olusturucu.png" \
     "${STAGE}/usr/share/pixmaps/rastgele-dort-islem-olusturucu.png"
 
