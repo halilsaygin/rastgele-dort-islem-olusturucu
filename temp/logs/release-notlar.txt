@@ -1,0 +1,13 @@
+## Rastgele Dört İşlem Oluşturucu v1.1.0
+
+### Yenilikler
+- Arayüz PyGTK4 (GTK 4) ile güncellendi; pencere başlıkları tek yerde toplandı
+- **Paketleme düzeltmesi:** Ortak `/usr/share/pixmaps/app_icon.png` kurulumu kaldırıldı (diğer okul uygulamalarıyla dosya çakışması `dpkg` kurulumunu düşürüyordu)
+- Tüm ikon ve masaüstü dosyaları paket adıyla kuruluyor:
+  - `rastgele-dort-islem-olusturucu.desktop`
+  - hicolor 48/64/128/256 + pixmaps `rastgele-dort-islem-olusturucu.png`
+
+### Kurulum (Pardus ETAP / Debian)
+```bash
+sudo apt install ./rastgele-dort-islem-olusturucu_1.1.0_all.deb
+```

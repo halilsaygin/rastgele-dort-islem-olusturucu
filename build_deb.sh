@@ -3,7 +3,7 @@
 # Debian (.deb) Paketleme Betiği
 # ============================================================================
 # Kullanım:
-#   ./build_deb.sh                      # kök dizine rastgele-dort-islem-olusturucu_1.0.0_all.deb
+#   ./build_deb.sh                      # kök dizine rastgele-dort-islem-olusturucu_1.1.0_all.deb
 #
 # Betik, dpkg-deb --root-owner-group --build yöntemiyle debhelper'a ihtiyaç
 # duymadan paketi derler ve her seferinde proje kök dizinine kaydeder.
@@ -11,7 +11,7 @@
 set -euo pipefail
 
 PROJ_NAME="rastgele-dort-islem-olusturucu"
-VERSION="1.0.0"
+VERSION="1.1.0"
 PKG_ARCH="all"
 DEB_NAME="${PROJ_NAME}_${VERSION}_${PKG_ARCH}.deb"
 
@@ -41,7 +41,7 @@ done
 echo "==> [2/7] DEBIAN/control yazılıyor"
 cat > "${STAGE}/DEBIAN/control" <<'EOF'
 Package: rastgele-dort-islem-olusturucu
-Version: 1.0.0
+Version: 1.1.0
 Section: education
 Priority: optional
 Architecture: all

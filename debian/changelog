@@ -1,3 +1,14 @@
+rastgele-dort-islem-olusturucu (1.1.0) unstable; urgency=medium
+
+  * PyGTK4 (GTK 4) arayüzüne geçildi; pencere başlıkları tek yerde toplandı.
+  * Paketleme: ortak /usr/share/pixmaps/app_icon.png kurulumu kaldırıldı
+    (ritmik-saymalar-sor ile dosya çakışması dpkg kurulumunu düşürüyordu).
+  * Tüm ikon ve masaüstü dosyaları paket adıyla kuruluyor
+    (/usr/share/pixmaps/rastgele-dort-islem-olusturucu.png,
+    hicolor 48/64/128/256 ve /usr/share/applications/rastgele-dort-islem-olusturucu.desktop).
+
+ -- halilsaygin <hllsygn357@hotmail.com>  Sun, 20 Dec 2026 23:10:00 +0300
+
 rastgele-dort-islem-olusturucu (1.0.0) unstable; urgency=medium
 
   * Pardus ETAP Linux için PyGTK4 (GTK4) ile yeniden tasarlandı.

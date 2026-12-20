@@ -54,3 +54,6 @@ Desktop.ini
 
 # Legacy / Misc
 todo.md
+
+# Claude Code yerel ayarları
+.claude/settings.local.json

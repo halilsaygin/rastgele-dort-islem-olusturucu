@@ -9,7 +9,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Pardus%20ETAP%20%7C%20Debian%20%7C%20Linux-blue?style=flat-square)](#)
 [![GTK](https://img.shields.io/badge/UI-PyGTK4%20(GTK%204.0)-4a86cf?style=flat-square)](#)
 [![Kategori](https://img.shields.io/badge/Section-Education-success?style=flat-square)](#)
-[![Versiyon](https://img.shields.io/badge/Version-1.0.0-orange?style=flat-square)](#)
+[![Versiyon](https://img.shields.io/badge/Version-1.1.0-orange?style=flat-square)](#)
 [![Lisans](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)](#lisans)
 
 </div>
@@ -100,10 +100,10 @@
 
 ### Yöntem 1: Hazır `.deb` Paketi ile Kurulum (Önerilen)
 
-Proje kök dizininde yer alan `rastgele-dort-islem-olusturucu_1.0.0_all.deb` paketini doğrudan Pardus veya Debian tabanlı sisteminize kurabilirsiniz:
+Proje kök dizininde yer alan `rastgele-dort-islem-olusturucu_1.1.0_all.deb` paketini doğrudan Pardus veya Debian tabanlı sisteminize kurabilirsiniz:
 
 ```bash
-sudo apt install ./rastgele-dort-islem-olusturucu_1.0.0_all.deb
+sudo apt install ./rastgele-dort-islem-olusturucu_1.1.0_all.deb
 ```
 
 Kurulum tamamlandıktan sonra uygulama **Eğitim (Education)** menüsünde **Dört İşlem Oluşturucu** olarak yerini alır veya terminalden aşağıdaki komutla başlatılabilir:
@@ -183,7 +183,7 @@ dpkg-buildpackage -us -uc -b
 ```text
 rastgele-dort-islem-olusturucu/
 ├── main.py                                        # GTK4 Gtk.Application giriş noktası
-├── rastgele-dort-islem-olusturucu_1.0.0_all.deb   # Kuruluma hazır Debian paketi (v1.0.0)
+├── rastgele-dort-islem-olusturucu_1.1.0_all.deb   # Kuruluma hazır Debian paketi (v1.1.0)
 ├── rastgele-dort-islem-olusturucu.desktop         # Masaüstü menü kısayolu (Education;Math;)
 ├── build_deb.sh                                   # dpkg-deb tabanlı paket oluşturma betiği
 ├── run_app.md                                     # Linux ve Win11 WSL çalıştırma kılavuzu
